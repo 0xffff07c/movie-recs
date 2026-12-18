@@ -1,7 +1,26 @@
 {
  "base": "https://0xffff07c.github.io/movie-recs/",
- "updated": "2026-12-11T18:23:40+08:00",
+ "updated": "2026-12-18T18:05:44+08:00",
  "issues": [
+  {
+   "date": "2026-12-18",
+   "label": "第 10 期",
+   "title": "每周片单",
+   "url": "https://0xffff07c.github.io/movie-recs/issues/2026-12-18.html",
+   "n": 10,
+   "nmov": 5,
+   "nser": 5,
+   "teaser": [
+    "周处除三害",
+    "长安的荔枝",
+    "第二个信号"
+   ],
+   "thumbs": [
+    "issues/thumbs/2026-12-18-1.jpg",
+    "issues/thumbs/2026-12-18-2.jpg",
+    "issues/thumbs/2026-12-18-3.jpg"
+   ]
+  },
   {
    "date": "2026-12-11",
    "label": "第 9 期",
